@@ -1,0 +1,378 @@
+Used polarity: inverted
+Top probs: [1.0, 8.877869273060668e-11, 3.893497503570931e-12]
+Top indices: [25, 36, 6]
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 1.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999995231628418, 4.565202686990233e-07, 1.527339723878668e-13]
+Top indices: [36, 22, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9807804226875305, 0.01609935238957405, 0.0031202516984194517]
+Top indices: [25, 36, 22]
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.9808
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0161
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0031
+
+Used polarity: inverted
+Top probs: [1.0, 3.5946301490952237e-09, 3.5767608493053604e-12]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9539808034896851, 0.046019162982702255, 7.456518735793338e-11]
+Top indices: [22, 36, 39]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.9540
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0460
+idx 39 -> encoder raw '8' -> mapping 'ਗ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.5141265392303467, 0.3788488507270813, 0.09870429337024689]
+Top indices: [36, 6, 22]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.5141
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.3788
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0987
+
+Used polarity: inverted
+Top probs: [0.979505181312561, 0.02049475722014904, 4.976099532427725e-09]
+Top indices: [6, 36, 25]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9795
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0205
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9998629093170166, 9.904463513521478e-05, 3.79863558919169e-05]
+Top indices: [36, 3, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.9999
+idx 3 -> encoder raw '12' -> mapping 'ਛ' -> conf 0.0001
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.8055331707000732, 0.1937384307384491, 0.0007210281910374761]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.8055
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.1937
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0007
+
+Used polarity: inverted
+Top probs: [0.9999994039535522, 5.691160254173155e-07, 5.935637376234897e-16]
+Top indices: [36, 22, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9997420907020569, 0.0002578489948064089, 1.3336642901151663e-09]
+Top indices: [6, 36, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9997
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0003
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.8268420696258545, 0.16463354229927063, 0.008524375036358833]
+Top indices: [22, 36, 25]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.8268
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.1646
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0085
+
+Used polarity: inverted
+Top probs: [1.0, 1.6647129638322489e-12, 6.791692317049958e-13]
+Top indices: [36, 25, 22]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.4321151375770569, 0.39577552676200867, 0.17171770334243774]
+Top indices: [25, 36, 6]
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.4321
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.3958
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.1717
+
+Used polarity: inverted
+Top probs: [0.9877362847328186, 0.012263618409633636, 6.981666444971779e-08]
+Top indices: [6, 36, 3]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9877
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0123
+idx 3 -> encoder raw '12' -> mapping 'ਛ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9856747984886169, 0.014324737712740898, 4.896742780147179e-07]
+Top indices: [25, 6, 36]
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.9857
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0143
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999986886978149, 8.232582899836416e-07, 5.155711164661625e-07]
+Top indices: [6, 26, 25]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9766446352005005, 0.0218488946557045, 0.0015065043698996305]
+Top indices: [25, 36, 6]
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.9766
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0218
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0015
+
+Used polarity: inverted
+Top probs: [0.9379101991653442, 0.062089789658784866, 5.864741331462753e-11]
+Top indices: [36, 22, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.9379
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0621
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.69979327917099, 0.3002067506313324, 3.807347839779318e-11]
+Top indices: [22, 36, 25]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.6998
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.3002
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 6.891452297708156e-09, 5.675157804295255e-17]
+Top indices: [22, 36, 25]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 1.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 1.6366332289408092e-08, 8.004819646489827e-15]
+Top indices: [6, 25, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 6.22001148503637e-12, 3.4693049892316544e-14]
+Top indices: [22, 6, 36]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 1.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9629904627799988, 0.01944439299404621, 0.01756412908434868]
+Top indices: [6, 22, 36]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9630
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0194
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0176
+
+Used polarity: inverted
+Top probs: [1.0, 3.2616199518997746e-08, 2.3424968562113513e-11]
+Top indices: [22, 36, 25]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 1.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9993472695350647, 0.000564371352083981, 8.840209193294868e-05]
+Top indices: [36, 25, 22]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.9993
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0006
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0001
+
+Used polarity: inverted
+Top probs: [1.0, 6.647275785365281e-11, 6.967621466770491e-13]
+Top indices: [36, 6, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.99998939037323, 1.0662036402209196e-05, 1.3173272151931203e-12]
+Top indices: [36, 25, 39]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 39 -> encoder raw '8' -> mapping 'ਗ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 4.664771173501503e-12, 8.852014377037053e-15]
+Top indices: [36, 6, 25]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 9.626226926684467e-09, 1.158874903049549e-15]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 2.5812869552200917e-15, 2.9832616869326705e-16]
+Top indices: [6, 25, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999988079071045, 1.1501452945594792e-06, 1.594490373069135e-10]
+Top indices: [36, 22, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999994039535522, 6.554785159096355e-07, 6.35804811577323e-11]
+Top indices: [22, 6, 36]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 1.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 2.051091740895572e-08, 4.9675005286216236e-15]
+Top indices: [6, 25, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 1.1311474673592059e-10, 7.473487106945953e-12]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.8861628174781799, 0.11383716762065887, 2.41041245767164e-15]
+Top indices: [36, 22, 26]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.8862
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.1138
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 7.81964354379383e-11, 7.318344606536964e-13]
+Top indices: [36, 6, 26]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 1.2659852055563192e-09, 2.920828162666922e-11]
+Top indices: [6, 25, 36]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 1.205894654863701e-15, 5.966397510063335e-17]
+Top indices: [6, 26, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0000
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9988394379615784, 0.0011527645401656628, 7.734772225376219e-06]
+Top indices: [36, 31, 39]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.9988
+idx 31 -> encoder raw '38' -> mapping 'ਗ਼' -> conf 0.0012
+idx 39 -> encoder raw '8' -> mapping 'ਗ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.8820168375968933, 0.11793411523103714, 3.054226181120612e-05]
+Top indices: [6, 26, 25]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.8820
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.1179
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9401395916938782, 0.05986040458083153, 8.971732211315864e-12]
+Top indices: [26, 6, 39]
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.9401
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0599
+idx 39 -> encoder raw '8' -> mapping 'ਗ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.5737552642822266, 0.2627313733100891, 0.16350868344306946]
+Top indices: [6, 36, 26]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.5738
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.2627
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.1635
+
+Used polarity: inverted
+Top probs: [0.9998396635055542, 0.00016017760208342224, 1.6745956088470848e-07]
+Top indices: [22, 36, 25]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.9998
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0002
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9963998794555664, 0.003600055119022727, 6.709196864523523e-14]
+Top indices: [6, 26, 25]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9964
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0036
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999904632568359, 9.416692591912579e-06, 8.127324946372028e-08]
+Top indices: [22, 36, 6]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 1.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9996045231819153, 0.000377701100660488, 1.7752119674696587e-05]
+Top indices: [6, 25, 22]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9996
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0004
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9593811631202698, 0.0405539944767952, 2.5808883947320282e-05]
+Top indices: [36, 25, 26]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.9594
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0406
+idx 26 -> encoder raw '33' -> mapping 'ਲ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [1.0, 9.989906579917218e-14, 3.72148047667918e-22]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.999994158744812, 5.879006494069472e-06, 5.467359343036549e-10]
+Top indices: [6, 36, 25]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 1.0000
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.999911904335022, 8.77399361343123e-05, 4.07132574764546e-07]
+Top indices: [6, 22, 36]
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.9999
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.0001
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9963808655738831, 0.003598242998123169, 2.0863259123871103e-05]
+Top indices: [22, 6, 36]
+idx 22 -> encoder raw '3' -> mapping 'ੲ' -> conf 0.9964
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0036
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999648332595825, 2.8821512387366965e-05, 6.276633939705789e-06]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
+Used polarity: inverted
+Top probs: [0.9999977350234985, 2.0182039861538215e-06, 2.510118406462425e-07]
+Top indices: [36, 25, 6]
+idx 36 -> encoder raw '5' -> mapping 'ਹ' -> conf 1.0000
+idx 25 -> encoder raw '32' -> mapping 'ਰ' -> conf 0.0000
+idx 6 -> encoder raw '15' -> mapping 'ਞ' -> conf 0.0000
+
